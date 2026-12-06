@@ -57,3 +57,6 @@ node_modules/
 # --- misc ---
 .DS_Store
 desktop.ini
+
+# --- security sweep ---
+*.key
